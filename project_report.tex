@@ -1,0 +1,44 @@
+\documentclass{article}
+\usepackage{geometry}
+\geometry{a4paper, margin=1in}
+\usepackage{hyperref}
+
+\title{HRMS Project Technology Stack}
+\author{Project Report}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\section{Introduction}
+This document outlines the technologies, libraries, and tools used in the Human Resource Management System (HRMS) project. The system is a desktop application built to manage various HR-related tasks.
+
+\section{Core Technologies}
+\begin{itemize}
+    \item \textbf{Programming Language:} The application is developed using Java, a versatile and widely-used object-oriented programming language.
+    \item \textbf{User Interface (UI):} The graphical user interface is built with Java Swing, a part of the Java Foundation Classes (JFC). It provides a rich set of widgets for creating desktop applications.
+\end{itemize}
+
+\section{Database}
+\begin{itemize}
+    \item \textbf{Database Management System (DBMS):} The backend database is Microsoft SQL Server. It is used to store all the application data, including employee information, leave requests, and salary details.
+    \item \textbf{Database Connectivity:} Java Database Connectivity (JDBC) is used to connect the Java application with the SQL Server database. Specifically, the \textit{Microsoft JDBC Driver for SQL Server} is utilized.
+\end{itemize}
+
+\section{Development and Build Tools}
+\begin{itemize}
+    \item \textbf{Integrated Development Environment (IDE):} The project appears to be developed using Apache NetBeans, as indicated by the presence of the \texttt{nbproject} directory.
+    \item \textbf{Build System:} Apache Ant is used for automating the build process, as evidenced by the \texttt{build.xml} file.
+\end{itemize}
+
+\section{Project Structure}
+The project is organized into the following main packages:
+\begin{itemize}
+    \item \texttt{hrms.db}: Contains the database connection logic.
+    \item \texttt{hrms.ui}: Holds all the Swing-based UI panels and frames.
+    \item \texttt{hrms.ui.dialogs}: Contains various dialog boxes used in the application.
+    \item \texttt{hrms.util}: Includes utility classes for common functionalities like table styling.
+\end{itemize}
+
+\end{document}
